@@ -2,7 +2,7 @@
 
 ## 1. Compilação e Instalação via Terminal
 
-Na raiz do repositório principal (`~/farmacia-app`):
+Na raiz do repositório principal (`~/minha-farma`):
 
 1. Execute `./gradlew installDebug` para compilar o APK de debug e instalar via ADB.
 2. Execute `adb shell monkey -p com.farmacia.app -c android.intent.category.LAUNCHER 1` para iniciar o aplicativo no dispositivo.
