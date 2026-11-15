@@ -23,3 +23,7 @@ O **Minha Farma** centraliza essas rotinas em uma interface simples, operando **
 3. **[Casos de Uso e ADRs](Casos-de-Uso-e-ADRs):** Mapeamento dos 11 Casos de Uso (`UC01`–`UC11`), Diagramas de Sequência (`SD`) e Registros de Decisões Arquiteturais.
 4. **[Matriz de Rastreabilidade](Matriz-de-Rastreabilidade):** Relação direta entre requisitos, casos de uso e classes Kotlin implementadas.
 5. **[Guia de Build e Testes](Guia-de-Build-e-Testes):** Instruções de compilação via Gradle e roteiro de validação funcional no Android.
+
+## Padrões de Contribuição e Fluxo de Trabalho
+
+Antes de submeter alterações ao código-fonte, consulte o **[Guia de Contribuição (CONTRIBUTING.md)](https://github.com/ljrogt/minha-farma/blob/master/CONTRIBUTING.md)** na raiz do repositório principal. Ele define as regras de criação de branches, padrões de commits, organização das camadas **BCE** e o modelo obrigatório para abertura de Pull Requests.
