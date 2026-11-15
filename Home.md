@@ -27,3 +27,7 @@ O **Minha Farma** centraliza essas rotinas em uma interface simples, operando **
 ## Padrões de Contribuição e Fluxo de Trabalho
 
 Antes de submeter alterações ao código-fonte, consulte o **[Guia de Contribuição (CONTRIBUTING.md)](https://github.com/ljrogt/minha-farma/blob/master/CONTRIBUTING.md)** na raiz do repositório principal. Ele define as regras de criação de branches, padrões de commits, organização das camadas **BCE** e o modelo obrigatório para abertura de Pull Requests.
+
+## Padrões de Contribuição e Fluxo de Trabalho
+
+Antes de submeter alterações ao código-fonte, consulte o **[Guia de Contribuição (CONTRIBUTING.md)](https://github.com/ljrogt/minha-farma/blob/master/CONTRIBUTING.md)** na raiz do repositório principal. Ele define as regras de criação de branches, padrões de commits, organização das camadas **BCE** e o modelo obrigatório para abertura de Pull Requests.
